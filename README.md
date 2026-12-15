@@ -22,6 +22,20 @@ I design, build and run production platforms for national institutions, newsroom
 | [filament-quick-login](https://github.com/slimani-dev/filament-quick-login) · [filament-cookie-consent](https://github.com/slimani-dev/filament-cookie-consent) | Small Filament plugins |
 | [ha-tiles](https://github.com/slimani-dev/ha-tiles) · [registry-api](https://github.com/slimani-dev/registry-api) · [.deployer](https://github.com/slimani-dev/.deployer) | Home Assistant in GNOME, a Go Docker registry proxy, Laravel Deployer recipes |
 
+## Linux & home lab
+
+Linux user since 2016. Daily driver: **Ubuntu 26.04 LTS** (GNOME on Wayland), kitty, PhpStorm, Docker. I write small tools for my own desk: [k631](https://github.com/slimani-dev/k631) (RGB and onboard settings for the Redragon K631 keyboard on Linux), [ha-tiles](https://github.com/slimani-dev/ha-tiles) (Home Assistant in GNOME Quick Settings), [net-label](https://github.com/slimani-dev/net-label) and [fileserve](https://github.com/slimani-dev/fileserve).
+
+The home lab runs my sites and client demos, slimani.dev included:
+
+- **Proxmox VE** on a Xeon E-2136 with a Quadro P4000, a 1 TB data disk and a separate backup disk; about ten LXC containers and VMs
+- **No open ports:** public sites reach the lab through a **Cloudflare Tunnel**; Traefik routes inside, and an internal DNS server serves the LAN
+- **Docker** host managed with Portainer and Komodo; Laravel apps shipped with [Deployer](https://github.com/slimani-dev/.deployer) to a dedicated demo container
+- **Local AI:** Ollama and Open WebUI on the P4000
+- **Self-hosted services:** S3-compatible object storage (RustFS), Chatwoot, Plane, Typesense, Gotenberg, Immich, Jellyfin
+- **Smart home:** Home Assistant, Zigbee2MQTT and an EMQX MQTT broker
+- All of it watched from [Muraqib](https://github.com/slimani-dev/muraqib), the dashboard I built for it
+
 ## Stack
 
 PHP 8.5 · Laravel 13 · Filament 5 · Inertia · Vue 3 + TypeScript · Livewire · Tailwind CSS · Pest · MySQL · Redis · Meilisearch · Docker · Nginx · Deployer · Cloudflare · Linux
